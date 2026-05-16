@@ -29,7 +29,7 @@ Pipeline Stages:
 
 ```
 TalentFilter/
-├── .claude/skills/resume_screening_skill/   # Claude skill (prompts, schemas, configs)
+├── resume_screening_skill/                  # Claude skill (prompts, schemas, configs)
 ├── backend/
 │   ├── app/
 │   │   ├── main.py              # FastAPI entry point
@@ -59,7 +59,7 @@ TalentFilter/
 │   ├── package.json
 │   ├── vite.config.ts
 │   └── tailwind.config.js
-├── data/                        # SQLite DB & uploaded files (created at runtime)
+├── data/                        # SQLite DB, uploads, & logs (created at runtime)
 ├── .env                         # Environment variables
 └── start.sh                     # Startup script
 ```
@@ -184,7 +184,7 @@ Key environment variables in `.env`:
 | `API_KEY` | `dev-api-key-change-me` | API authentication key |
 | `ANTHROPIC_API_KEY` | - | Your Anthropic API key |
 | `ANTHROPIC_BASE_URL` | `https://api.anthropic.com` | Anthropic API base URL or team gateway URL |
-| `ANTHROPIC_DEFAULT_MODEL` | `claude-haiku-4-5-20251001` | Fallback Claude model or team-gateway model ID |
+| `ANTHROPIC_DEFAULT_MODEL` | `anthropic/claude-haiku-4-5` | Fallback Claude model or team-gateway model ID |
 | `REDIS_URL` | `redis://localhost:6379/0` | Redis connection |
 | `DEBUG` | `true` | Enable debug mode & pretty logs |
 | `REDACT_PII` | `true` | Enable PII redaction stage |
