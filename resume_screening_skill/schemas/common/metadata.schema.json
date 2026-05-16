@@ -1,0 +1,11 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "processing_time_ms": { "type": "integer" },
+    "tokens_used": { "type": "integer" },
+    "confidence_score": { "type": "number", "minimum": 0, "maximum": 1 }
+  },
+  "required": ["processing_time_ms", "tokens_used", "confidence_score"],
+  "additionalProperties": false
+}

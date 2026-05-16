@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Stage3Response",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "candidate_name",
+    "overall_score",
+    "recommendation",
+    "category_scores",
+    "raw_score_before_penalties",
+    "penalties_applied",
+    "matched_skills",
+    "missing_skills",
+    "nice_to_have_matched",
+    "strengths",
+    "gaps",
+    "risk_flags",
+    "evidence",
+    "one_line_summary"
+  ],
+  "properties": {
+    "candidate_name": { "type": "string" },
+    "overall_score": { "type": "integer", "minimum": 0, "maximum": 100 },
+    "recommendation": { "type": "string", "enum": ["Strong match", "Potential match", "Weak match", "Reject"] },
+    "category_scores": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["core_skills", "experience", "impact", "domain_fit", "education", "ats_communication"],
+      "properties": {
+        "core_skills": { "type": "integer" },
+        "experience": { "type": "integer" },
+        "impact": { "type": "integer" },
+        "domain_fit": { "type": "integer" },
+        "education": { "type": "integer" },
+        "ats_communication": { "type": "integer" }
+      }
+    },
+    "raw_score_before_penalties": { "type": "integer" },
+    "penalties_applied": { "type": "integer" },
+    "matched_skills": { "type": "array", "items": { "type": "string" } },
+    "missing_skills": { "type": "array", "items": { "type": "string" } },
+    "nice_to_have_matched": { "type": "array", "items": { "type": "string" } },
+    "strengths": { "type": "array", "items": { "type": "string" } },
+    "gaps": { "type": "array", "items": { "type": "string" } },
+    "risk_flags": { "type": "array", "items": { "type": "string" } },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["claim", "resume_line"],
+        "properties": {
+          "claim": { "type": "string" },
+          "resume_line": { "type": "string" }
+        }
+      }
+    },
+    "one_line_summary": { "type": "string" }
+  }
+}

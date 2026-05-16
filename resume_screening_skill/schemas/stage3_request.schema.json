@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Stage3Request",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["jd_object", "resume_object", "rubric_weights"],
+  "properties": {
+    "jd_object": { "type": "object" },
+    "resume_object": { "type": "object" },
+    "rubric_weights": { "type": "object" }
+  }
+}

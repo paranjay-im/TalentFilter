@@ -1,0 +1,7 @@
+{
+  "stage0": "anthropic/claude-haiku-4-5",
+  "stage0_5": "anthropic/claude-haiku-4-5",
+  "stage1": "anthropic/claude-haiku-4-5",
+  "stage2": "anthropic/claude-haiku-4-5",
+  "stage3": "anthropic/claude-haiku-4-5"
+}

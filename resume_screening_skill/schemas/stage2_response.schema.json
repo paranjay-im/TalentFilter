@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Stage2Response",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "candidate_name",
+    "contact_email",
+    "contact_phone",
+    "total_years_experience",
+    "skills",
+    "companies",
+    "education",
+    "certifications",
+    "achievements",
+    "employment_gaps",
+    "raw_text"
+  ],
+  "properties": {
+    "candidate_name": { "type": "string" },
+    "contact_email": { "type": ["string", "null"] },
+    "contact_phone": { "type": ["string", "null"] },
+    "total_years_experience": { "type": ["number", "null"] },
+    "skills": { "type": "array", "items": { "type": "string" } },
+    "companies": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "role", "start_year", "end_year", "is_current", "duration_months"],
+        "properties": {
+          "name": { "type": "string" },
+          "role": { "type": "string" },
+          "start_year": { "type": ["number", "null"] },
+          "end_year": { "type": ["number", "null"] },
+          "is_current": { "type": "boolean" },
+          "duration_months": { "type": ["number", "null"] }
+        }
+      }
+    },
+    "education": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["degree", "field", "institution", "year"],
+        "properties": {
+          "degree": { "type": "string" },
+          "field": { "type": "string" },
+          "institution": { "type": "string" },
+          "year": { "type": ["number", "null"] }
+        }
+      }
+    },
+    "certifications": { "type": "array", "items": { "type": "string" } },
+    "achievements": { "type": "array", "items": { "type": "string" } },
+    "employment_gaps": { "type": "array", "items": { "type": "string" } },
+    "raw_text": { "type": "string" }
+  }
+}

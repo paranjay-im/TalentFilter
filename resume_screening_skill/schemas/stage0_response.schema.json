@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Stage0Output",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["raw_text", "char_count", "extraction_method", "warnings"],
+  "properties": {
+    "raw_text": { "type": "string" },
+    "char_count": { "type": "integer", "minimum": 0 },
+    "extraction_method": { "type": "string", "enum": ["pdfjs", "mammoth", "text"] },
+    "warnings": { "type": "array", "items": { "type": "string" } }
+  }
+}

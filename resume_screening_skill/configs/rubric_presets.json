@@ -1,0 +1,34 @@
+{
+  "software_engineer": {
+    "core_skills": 30,
+    "experience": 25,
+    "impact": 15,
+    "domain_fit": 10,
+    "education": 5,
+    "ats_communication": 10
+  },
+  "product_manager": {
+    "core_skills": 20,
+    "experience": 25,
+    "impact": 20,
+    "domain_fit": 15,
+    "education": 5,
+    "ats_communication": 10
+  },
+  "data_analyst": {
+    "core_skills": 25,
+    "experience": 20,
+    "impact": 20,
+    "domain_fit": 10,
+    "education": 10,
+    "ats_communication": 10
+  },
+  "sales": {
+    "core_skills": 15,
+    "experience": 20,
+    "impact": 30,
+    "domain_fit": 15,
+    "education": 5,
+    "ats_communication": 10
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Stage1Response",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "role_title",
+    "seniority",
+    "domain",
+    "must_have_skills",
+    "nice_to_have_skills",
+    "years_experience_min",
+    "years_experience_max",
+    "key_responsibilities",
+    "important_keywords",
+    "location_requirement",
+    "team_context"
+  ],
+  "properties": {
+    "role_title": { "type": ["string", "null"] },
+    "seniority": { "type": ["string", "null"], "enum": ["junior", "mid", "senior", "lead", "staff", "principal", null] },
+    "domain": { "type": ["string", "null"] },
+    "must_have_skills": { "type": "array", "items": { "type": "string" } },
+    "nice_to_have_skills": { "type": "array", "items": { "type": "string" } },
+    "years_experience_min": { "type": ["number", "null"] },
+    "years_experience_max": { "type": ["number", "null"] },
+    "key_responsibilities": { "type": "array", "items": { "type": "string" } },
+    "important_keywords": { "type": "array", "items": { "type": "string" } },
+    "location_requirement": { "type": ["string", "null"], "enum": ["remote", "onsite", "hybrid", null] },
+    "team_context": { "type": ["string", "null"] }
+  }
+}

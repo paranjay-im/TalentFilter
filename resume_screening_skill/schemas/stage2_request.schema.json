@@ -1,0 +1,10 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Stage2Request",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["resume_text"],
+  "properties": {
+    "resume_text": { "type": "string" }
+  }
+}

@@ -1,0 +1,18 @@
+# Python
+venv/
+backend/app/__pycache__/
+*.pyc
+
+# Node / frontend builds
+frontend/node_modules/
+frontend/dist/
+
+# Local data / runtime files
+.env
+data/db.sqlite
+data/logs/
+data/uploads/
+tmp/
+
+# Generated output
+tree_output.txt

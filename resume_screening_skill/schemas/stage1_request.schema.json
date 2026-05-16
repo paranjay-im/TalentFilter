@@ -1,0 +1,10 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Stage1Request",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["job_description_text"],
+  "properties": {
+    "job_description_text": { "type": "string" }
+  }
+}
